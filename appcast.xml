@@ -1,8 +1,24 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>fala ai</title>
+        <item>
+            <title>0.5.0</title>
+            <pubDate>Wed, 16 Dec 2026 17:10:48 -0300</pubDate>
+            <link>https://github.com/Gitarcitano/falai-releases/releases</link>
+            <sparkle:version>94</sparkle:version>
+            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Com a revisão rápida ativada, o fala.ai pode entregar frases simples em português mais cedo após o ditado no tom Limpo.
+]]></description>
+            <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.5.0/fala.ai-0.5.0.dmg" length="62274115" type="application/octet-stream" sparkle:edSignature="Cte2T+Z4yPBiv4O0bUaFn5hb71VFQM0YJRPCxbRqqxP2UMwULsARsrvpLFpc8v8jmV5Dk8Sa3YAQymko2t05AQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.5.0/fala-ai94-93.delta" sparkle:deltaFrom="93" length="1241918" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qZoJ+Pls5G1DHP7AbB4nTXTTp8QH69ZfyvmD4cpqspDmz0PgjKlstcgTwlvenMqkbkwuRLvXCPD81pIAyXLdAw=="/>
+            </sparkle:deltas>
+        </item>
         <item>
             <title>0.4.0</title>
             <pubDate>Wed, 16 Dec 2026 14:19:20 -0300</pubDate>
@@ -23,7 +39,8 @@ O fala.ai pode ajustar o tom ao site aberto e aprender palavras que você corrig
             <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.4.0/fala.ai-0.4.0.dmg" length="62266234" type="application/octet-stream" sparkle:edSignature="LCFVebMi7w/AxaHx44DWO8ffaOKVk3o01NHoJePJC87gjr918YWSJpOSAr16fYxMPFVD0AeqUuN7HgqkfinIBw=="></enclosure>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: Btm535lKVfkBTyac82rdrsWF8X5InYNtrZd8ojoGF17NccOq42BwBd+2z44Y9xMn02eORDwgFD+iYDgOnHMeBQ==
-length: 2040
+</rss>
+<!-- sparkle-signatures:
+edSignature: oT9khS2t8yAI1Czu0u6sz/CEBg7fRl/+ZXkn2Jn1mwXFujh6oJKnX5qwhzgbiSVD+B7djX1GNnYIzNeo0vdXCw==
+length: 3406
 -->
