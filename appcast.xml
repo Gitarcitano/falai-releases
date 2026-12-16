@@ -1,0 +1,29 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>fala ai</title>
+        <item>
+            <title>0.4.0</title>
+            <pubDate>Wed, 16 Dec 2026 14:19:20 -0300</pubDate>
+            <link>https://github.com/Gitarcitano/falai-releases/releases</link>
+            <sparkle:version>93</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Novidades do build 93
+
+- **Edite uma seleção por voz.** Ative a opção em Ajustes → Ditado, selecione um trecho, pressione ⌃⌥ E e diga como quer mudar o texto. Você pode trocar o atalho. O recurso requer Apple Intelligence e permissão de Acessibilidade.
+- **Dite em sequência.** Em campos compatíveis, o fala.ai insere o espaço entre um ditado e o próximo.
+- **Revise com mais fidelidade.** O app pode recuperar palavras trocadas na revisão e repetir a transcrição quando o Whisper reproduz o dicionário.
+
+## Tom e dicionário
+
+O fala.ai pode ajustar o tom ao site aberto e aprender palavras que você corrige logo depois de ditar. As duas opções vêm ligadas. Para mudar cada uma delas, abra **Ajustes → Ditado**. Se você sincroniza o dicionário, as palavras aprendidas também podem ser sincronizadas.
+]]></description>
+            <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.4.0/fala.ai-0.4.0.dmg" length="62266234" type="application/octet-stream" sparkle:edSignature="LCFVebMi7w/AxaHx44DWO8ffaOKVk3o01NHoJePJC87gjr918YWSJpOSAr16fYxMPFVD0AeqUuN7HgqkfinIBw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: Btm535lKVfkBTyac82rdrsWF8X5InYNtrZd8ojoGF17NccOq42BwBd+2z44Y9xMn02eORDwgFD+iYDgOnHMeBQ==
+length: 2040
+-->
