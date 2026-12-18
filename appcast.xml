@@ -6,6 +6,30 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>fala ai</title>
         <item>
+            <title>0.6.0</title>
+            <pubDate>Fri, 18 Dec 2026 17:16:32 -0300</pubDate>
+            <link>https://github.com/Gitarcitano/falai-releases/releases</link>
+            <sparkle:version>96</sparkle:version>
+            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+### iPhone e iPad
+
+- Acompanhe a calibração do teclado e reinicie o aprendizado em Ajustes. O Início mostra como transcrever um áudio do WhatsApp.
+- O teclado identifica a conversa de treino pelo campo de texto. No iPad, você pode ditar em outro app ao lado sem que o ditado conte como treino.
+- O teclado usa até duas palavras seguintes para recuperar mais acentos em português, inclusive quando você alterna entre toques e deslizes.
+
+### iPhone, iPad e Mac
+
+- Quando disponível, “Compartilhar métricas de uso” vem ligada por padrão. O envio só começa após sua confirmação. Você pode desligar a opção nas boas-vindas ou nos ajustes. As métricas nunca incluem áudio ou texto.
+
+### Mac
+
+- Novo modelo de voz opcional em teste, o Preciso V2 (beta), em Ajustes > Ditado: mais rápido que o Preciso e acerta mais termos técnicos. Só em Mac com Apple silicon, com download de cerca de 1,6 GB.
+]]></description>
+            <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.6.0/fala.ai-0.6.0.dmg" length="78650766" type="application/octet-stream" sparkle:edSignature="1Onb4pB5AX9VD8ieYxGw3jsEhPX1IwawAEZMssNx3UDxNDqaubiHgRbPRoui9mg5muIhjE/7JA9e0bzqkzDSCA=="/>
+        </item>
+        <item>
             <title>0.5.0</title>
             <pubDate>Wed, 16 Dec 2026 17:10:48 -0300</pubDate>
             <link>https://github.com/Gitarcitano/falai-releases/releases</link>
@@ -36,11 +60,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 O fala.ai pode ajustar o tom ao site aberto e aprender palavras que você corrige logo depois de ditar. As duas opções vêm ligadas. Para mudar cada uma delas, abra **Ajustes → Ditado**. Se você sincroniza o dicionário, as palavras aprendidas também podem ser sincronizadas.
 ]]></description>
-            <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.4.0/fala.ai-0.4.0.dmg" length="62266234" type="application/octet-stream" sparkle:edSignature="LCFVebMi7w/AxaHx44DWO8ffaOKVk3o01NHoJePJC87gjr918YWSJpOSAr16fYxMPFVD0AeqUuN7HgqkfinIBw=="></enclosure>
+            <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.4.0/fala.ai-0.4.0.dmg" length="62266234" type="application/octet-stream" sparkle:edSignature="LCFVebMi7w/AxaHx44DWO8ffaOKVk3o01NHoJePJC87gjr918YWSJpOSAr16fYxMPFVD0AeqUuN7HgqkfinIBw=="/>
         </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: oT9khS2t8yAI1Czu0u6sz/CEBg7fRl/+ZXkn2Jn1mwXFujh6oJKnX5qwhzgbiSVD+B7djX1GNnYIzNeo0vdXCw==
-length: 3406
+edSignature: LGuyBWvDT9TJu07Zf6gpnJcia91gEos6wUJe3sgJ8nuYu0IeDGKZLDJkPEO7/SARnQTo10EcR1j0vMu6Jp0qDw==
+length: 5080
 -->
