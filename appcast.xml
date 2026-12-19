@@ -6,6 +6,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>fala ai</title>
         <item>
+            <title>0.7.1</title>
+            <pubDate>Sat, 19 Dec 2026 17:38:42 -0300</pubDate>
+            <link>https://github.com/Gitarcitano/falai-releases/releases</link>
+            <sparkle:version>99</sparkle:version>
+            <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+### Todas as plataformas
+
+- O ditado não escreve mais reticências quando você faz uma pausa para pensar, com qualquer modelo de voz: “ele parece só... Talvez” sai “ele parece só. Talvez”.
+
+### iPhone, iPad e Mac
+
+- Palavra ditada no meio de uma frase, ou por cima de uma palavra selecionada, entra no lugar sem maiúscula e sem ponto final: selecionar “tambem” e dizer “também” troca só a palavra. Nomes, siglas e termos do dicionário continuam como estão.
+
+### iPhone e iPad
+
+- O teclado volta a pôr o acento em palavras como “também” e “você” mesmo quando você edita a palavra no meio ou já deixou a forma sem acento passar antes.
+]]></description>
+            <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.7.1/fala.ai-0.7.1.dmg" length="78670225" type="application/octet-stream" sparkle:edSignature="529QPXm6SWRWBEPejfwuMvN1jkVBwcoIxoNrVgbzZsjjkOq9IJYux/vTh+rmTPvIDFAeWXngtlfg4K5GWrjnCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.7.1/fala-ai99-98.delta" sparkle:deltaFrom="98" length="3617710" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Bp57ggrJZToUPBkpU66q8iqx6zT5CoWSesCi51gPTg2nm7h0l0cxw3PyUd19tpFXcpQR+cyYIhfsYR5bJpa9AA=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.7.1/fala-ai99-97.delta" sparkle:deltaFrom="97" length="4002734" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RyueuzSau7udaDqTzdQL64djfjeWPWeGXnNK+nNRgthSuGB98jZKnCoEG+EGTOCcnh0itnKl3YL4NvU8QC6CDA=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.7.1/fala-ai99-96.delta" sparkle:deltaFrom="96" length="4124730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="480TmTv55mPvDaiK61IediXJpLC1ecamMXGe07I+rNET7lnfo/SJV7tAsE4mD9h6+kop0sD0jjC6YcxZsw98Bw=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.7.1/fala-ai99-94.delta" sparkle:deltaFrom="94" length="16677078" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="j2eft7OkThNurEEEWam5u3eHK+S2ruMWSLxGbGyi1TqDN2Q9UCzPstiFVUDHOzY+XWGv3nHu/rjKHI/lpqboDw=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.7.1/fala-ai99-93.delta" sparkle:deltaFrom="93" length="16697154" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="K2KL7W3WJvccp0+np/dRJX1crGLFdIivVv3nu3DU6eGSzROgmsHYQxw/SU+xijzF3PCsbnNd+88RvHP/6skICw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.7.0</title>
             <pubDate>Fri, 18 Dec 2026 21:16:59 -0300</pubDate>
             <link>https://github.com/Gitarcitano/falai-releases/releases</link>
@@ -104,6 +133,6 @@ O fala.ai pode ajustar o tom ao site aberto e aprender palavras que você corrig
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: B5Ju0XW26Zepcxl5QRSKR8a7tgI3vygmjN8EMDKMHHmqgIxffg5KXz5O/CojH+HGa7FHmCwaiiPTriYcSkZkDQ==
-length: 9909
+edSignature: UoOJAj2Gtm5vyFke5C3f7KE1bRJGoVZVhs9fBiYUE4GD0PZuZ857G9zu2JZ0RxsfLlSmdH7sZMJhe2NDcNYtBQ==
+length: 13466
 -->
