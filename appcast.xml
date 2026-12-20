@@ -6,6 +6,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>fala ai</title>
         <item>
+            <title>0.8.0</title>
+            <pubDate>Sun, 20 Dec 2026 14:49:56 -0300</pubDate>
+            <link>https://github.com/Gitarcitano/falai-releases/releases</link>
+            <sparkle:version>100</sparkle:version>
+            <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+### iPhone, iPad e Mac
+
+- O ditado usa as palavras ao redor para decidir quando aplicar uma correção aprendida. Assim, você pode falar de Claude e da cloud da AWS na mesma frase.
+]]></description>
+            <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.8.0/fala.ai-0.8.0.dmg" length="101633244" type="application/octet-stream" sparkle:edSignature="ATT0vWKjlwkFmg6FF7ko2cHQMCVTLbObl9I1PjvZ1iQ7wlNTPwT18r51GqmtZ97Ubld2bZnPILOTLhyASn4BCQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.8.0/fala-ai100-99.delta" sparkle:deltaFrom="99" length="19956998" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="z4UXKnXdzAIZ8IYyoWvJfy/YpB6u7kBqlcgbMIGAAfYd/BlB1QTel5Cep7qZRCh0YVfsW/5OF4xEhdAEyDcKAg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.7.1</title>
             <pubDate>Sat, 19 Dec 2026 17:38:42 -0300</pubDate>
             <link>https://github.com/Gitarcitano/falai-releases/releases</link>
@@ -133,6 +150,6 @@ O fala.ai pode ajustar o tom ao site aberto e aprender palavras que você corrig
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: UoOJAj2Gtm5vyFke5C3f7KE1bRJGoVZVhs9fBiYUE4GD0PZuZ857G9zu2JZ0RxsfLlSmdH7sZMJhe2NDcNYtBQ==
-length: 13466
+edSignature: 8d9gp61NL/PtvgH9sQ3Xq7R2s9fL/vJlHgjellxzzXPdBLn/KN1IDQ3QDZyxhYLFAa4QTlcndXIUfcCwcz0hDA==
+length: 14892
 -->
