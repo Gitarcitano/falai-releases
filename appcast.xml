@@ -6,6 +6,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>fala ai</title>
         <item>
+            <title>0.8.1</title>
+            <pubDate>Sun, 20 Dec 2026 23:48:09 -0300</pubDate>
+            <link>https://github.com/Gitarcitano/falai-releases/releases</link>
+            <sparkle:version>101</sparkle:version>
+            <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+### Todas as plataformas
+
+- Ao repetir um nome para demonstrar a pronúncia, o ditado usa o nome completo em uma frase próxima para escolher a grafia, mesmo sem uma correção pessoal.
+]]></description>
+            <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.8.1/fala.ai-0.8.1.dmg" length="101642767" type="application/octet-stream" sparkle:edSignature="kXGTqUAPLn4Ne1mPST3FMmF/Dx/hy2klXKGCdkwK7cX3R2OCg5nOkTobjYfZgaiX66a0YWQNYoE9KHZUUoRPCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.8.1/fala-ai101-100.delta" sparkle:deltaFrom="100" length="3190346" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="oytdJ7rTza5QxreO0gRDjC0RdF/qExmUAsZmfndhT74JRjyabRrk/VvYGHWzG1hFUGLL/52oG1zvMnGbiTdMCQ=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.8.1/fala-ai101-99.delta" sparkle:deltaFrom="99" length="19960834" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="O8pXoNQW/CAnFN65BMBZjp30/4W2MeSgLa+LSuYBNro4lIekCg6jr2///0B8WybgjL02aZyRQI0BAMDMPsqvBQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.8.0</title>
             <pubDate>Sun, 20 Dec 2026 14:49:56 -0300</pubDate>
             <link>https://github.com/Gitarcitano/falai-releases/releases</link>
@@ -150,6 +168,6 @@ O fala.ai pode ajustar o tom ao site aberto e aprender palavras que você corrig
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 8d9gp61NL/PtvgH9sQ3Xq7R2s9fL/vJlHgjellxzzXPdBLn/KN1IDQ3QDZyxhYLFAa4QTlcndXIUfcCwcz0hDA==
-length: 14892
+edSignature: pKs4X7XDXQRTYz35u28xf7uLaO+/VX3vhqoPYEpYaPQzoUOYzvkSmj/mnhtx+ujcHj363N3lWXGSoT1xRe+8Cg==
+length: 16736
 -->
