@@ -6,6 +6,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>fala ai</title>
         <item>
+            <title>0.8.7</title>
+            <pubDate>Tue, 22 Dec 2026 17:55:41 -0300</pubDate>
+            <link>https://github.com/Gitarcitano/falai-releases/releases</link>
+            <sparkle:version>107</sparkle:version>
+            <sparkle:shortVersionString>0.8.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+### Mac
+
+- Com o Versátil ou o Preciso V2, uma pausa no meio da frase deixa de virar ponto na maioria das vezes em ditados mais longos.
+]]></description>
+            <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.8.7/fala.ai-0.8.7.dmg" length="101747021" type="application/octet-stream" sparkle:edSignature="HrHjPiTmgN9fdW28gRap3TyEWXlnRb0UJat5a2SNX4rsoG/cI4YhnvYkP+7bLlqGPJ2/paHJYoCf0HTnbyEeCQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.8.7/fala-ai107-106.delta" sparkle:deltaFrom="106" length="2656574" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZgIgA6LlJvoDBphz26fRNT2kWvxEG7uOC5vHMqtiQg7y1NWvV/76hIdu6HuYmk+8roduOhdskvVpmfjrsDpvAA=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.8.7/fala-ai107-105.delta" sparkle:deltaFrom="105" length="3729942" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DZ+OMv7KIMAdCZUNV0EuewiVgyLqzZWnU+v7iwte1wuIlxU7MXaNj0iuzhtNujZVJfQpNHd8xf83yr2BbB8PCQ=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.8.7/fala-ai107-104.delta" sparkle:deltaFrom="104" length="3808006" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4nZoFiIAkQdaKXSCkcPuDGAkcloSVmPaF0irjpd47zNtqGWK3GYkt8s9ZgQs2LEGzcyEMOf+17L5kl4LWGEzDw=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.8.7/fala-ai107-103.delta" sparkle:deltaFrom="103" length="3889366" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WDXI9HSbh08wm/2eWOxzvLENOVM3ZNweTmTXRK2hjK34L85/OuHyKjk6U8dG2lTOmNM+pksX6rmqqfj+1Pq2Dw=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.8.7/fala-ai107-102.delta" sparkle:deltaFrom="102" length="3840230" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pAIT758+NllgJE6LdqTtfrI9wA1Nro/XnVpjxKb8qaQ+6SBlywZH6CbMvgEU8aMzGl2V14UgH0BLjfg8/mErAA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.8.6</title>
             <pubDate>Tue, 22 Dec 2026 16:30:49 -0300</pubDate>
             <link>https://github.com/Gitarcitano/falai-releases/releases</link>
@@ -273,6 +294,6 @@ O fala.ai pode ajustar o tom ao site aberto e aprender palavras que você corrig
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 9iAOH8SamRNrQK+9UJkjToNRrR9MyIlPZ+pcHcL8Auhkob4mEaYR9iQwUHITxPzJ06ADE/ebpznD6hlqMUA1Ag==
-length: 31449
+edSignature: 9oJP1BLPJVuLAVRcfFKIDwtWLJLU7SqOjdxk2KRVpmSxminB9a+Pg6No3gem+01U6eqp1ysSpc0xBelkRQOQAg==
+length: 34487
 -->
