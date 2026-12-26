@@ -6,6 +6,91 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>fala ai</title>
         <item>
+            <title>0.11.0</title>
+            <pubDate>Fri, 25 Dec 2026 22:40:14 -0300</pubDate>
+            <link>https://github.com/Gitarcitano/falai-releases/releases</link>
+            <sparkle:version>116</sparkle:version>
+            <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+### Todas as plataformas
+
+- Com milhares de entradas no dicionário, o texto fica pronto bem mais rápido depois da parada.
+- "Quer dizer" como verbo e negações como "acho que não, não precisa" não perdem mais palavras nem mudam de sentido.
+- "O carro é 80 mil" não vira mais 801000, e "sala 2 um aluno" não vira "sala 21".
+- Em inglês, a sigla "ER" não some mais do texto.
+- Sair da conta durante uma sincronização ou um login não reconecta mais a conta sozinho.
+- Palavras do dicionário salvas quase ao mesmo tempo em outro aparelho deixam de ficar para trás.
+- O dicionário avisa quando a forma errada já leva a outra palavra, em vez de salvar uma troca que nunca valeria.
+- A limpeza do Histórico apaga também as palavras de termos com "+", como C++.
+
+### iPhone, iPad e Mac
+
+- Snippets: cadastre um gatilho, como "minha assinatura", e diga essas palavras no ditado para inserir o texto pronto, com várias linhas se quiser. Ficam junto do Dicionário.
+- Pontuação ditada por extenso: "vírgula", "ponto final", "ponto de interrogação", "ponto de exclamação", "dois pontos" e "ponto e vírgula" viram o sinal. Vale em português e inglês.
+- E-mails e endereços ditados: "ana arroba gmail ponto com" vira ana@gmail.com. "Barra" e "underline" viram / e _ dentro de um endereço ou identificador.
+- A transcrição de arquivos também aceita vídeo (MP4 e MOV).
+- Dá para exportar o Histórico em texto, Markdown ou JSON.
+- O Dicionário importa os arquivos do Superwhisper, do VoiceInk e do Spokenly, e listas em CSV, como a do Wispr Flow.
+- Se o download de um modelo de voz cair, "Tentar de novo" continua de onde parou, em vez de baixar tudo outra vez. Vale para o Versátil, o Rápido e, no Mac, o Preciso V2.
+- O Dicionário com centenas ou milhares de palavras abre sem travar, e apagar uma palavra também.
+- Com o Versátil, um clique ou uma batida durante o ditado nem sempre faz mais o app ouvir a gravação inteira de novo: o texto pode sair antes, com menos palavras perdidas. No iPhone e no iPad, vale para o ditado no app.
+
+### iPhone e iPad
+
+- No primeiro uso sem Wi-Fi, dá para baixar o Versátil na hora com dados móveis. O app mostra o tamanho antes e só baixa se você tocar.
+- Se o primeiro ditado sair com o Básico porque o Versátil ainda baixava, o app refaz o texto com o Versátil quando ele fica pronto, se você ainda estiver no resultado. O áudio fica só na memória e some logo depois.
+- O primeiro uso mostra o andamento do download do modelo de voz e diz quando ele parou ou quando falta espaço.
+- O download do Versátil e do Rápido continua sozinho quando a internet volta, e um download deles que começou no Wi-Fi não passa mais para os dados móveis sem você permitir.
+- Comece e termine um ditado pelo Botão de Ação, pela Central de Controle, pelo Toque Atrás ou pelo app Atalhos, com a ação "Ditar". Com o teclado do fala.ai aberto o texto entra no campo; sem ele, vai para a área de transferência.
+- Com um dicionário de centenas de palavras, o app e o teclado não travam mais logo depois que o texto ditado aparece.
+- O app abre mais rápido para quem tem muitos ditados no Histórico.
+- Com meses de histórico, o Início responde mais rápido ao trocar o período, ao abrir "Mais tons" e depois de cada ditado.
+- Com "Manter por" em Nunca, ou ao apagar o histórico, o app não guarda mais a contagem de palavras dos ditados.
+- Desfazer não apaga mais texto de outro campo ou de outro lugar do campo, e devolve a seleção apagada ou trocada por ditado.
+- Uma ligação durante a transcrição, ou parar bem no limite de 10 minutos, não perde mais o ditado.
+- Cancelar um pedido não derruba mais o ditado seguinte.
+- Dois espaços não apagam mais a quebra de linha nem dobram o ponto.
+- A correção automática não escreve mais "IPhone".
+- Itens apagados da área de transferência não voltam mais.
+- A Revisão rápida não descarta mais a pontuação por causa de um horário.
+- Avisos repetidos do teclado voltam a aparecer, e a tela de abertura fica escura.
+
+### Mac
+
+- "Enviar com Return" (em Ajustes, desligado por padrão): aperte Return durante a gravação ou termine a fala com "enviar" para inserir o texto e enviar.
+- O atalho do ditado pode ser um botão extra do mouse ou dois toques numa tecla modificadora.
+- O Versátil ficou menor e mais rápido: quem baixa agora baixa 454 MB no lugar de 530 MB, e o texto sai um pouco antes, com os mesmos acertos. Quem já tem o modelo continua com ele, sem baixar nada; para trocar, apague o modelo em Ajustes e baixe de novo.
+- O app não trava mais por um instante depois de cada ditado para quem tem milhares de ditados no Histórico.
+- Em Ajustes, "Abrir ao iniciar o Mac" acompanha o que você muda nos Ajustes do Sistema com a tela aberta.
+- Quando o app de destino fecha ou não volta para a frente, a pílula avisa que o texto foi copiado, em vez de dizer que digitou.
+- Um aviso de erro não some mais antes da hora por causa de um erro anterior.
+- Na configuração inicial, apertar outra tecla enquanto segura o atalho não deixa mais o microfone ligado.
+- Nos Ajustes, gravar um atalho cancela a gravação de outro que estava aberta.
+- Ditado no tom Limpo não leva mais crases ao terminal.
+
+### Linux
+
+- Entrar na conta num computador novo baixa o dicionário com bem menos dados. Em internet muito lenta, a sincronização de um dicionário grande agora termina em vez de falhar.
+- O ditado começa a gravar assim que o microfone manda som, sem a espera fixa de antes.
+- No modo segurar, a gravação termina se o teclado for desconectado.
+- Baixar o volume durante o ditado preserva o equilíbrio entre os canais.
+- Um `config.json` que não abre não é mais substituído, e valores absurdos não derrubam o app.
+- O gravador de atalhos aceita Shift com números e pontuação.
+- A bandeja avisa quando o modelo de voz não carrega.
+- Entrar e sair da conta funciona com o chaveiro bloqueado.
+- Ditado no tom Limpo não leva mais crases ao terminal.
+]]></description>
+            <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.11.0/fala.ai-0.11.0.dmg" length="126414427" type="application/octet-stream" sparkle:edSignature="2s/ngyM15mqAsK0UQrpEiqnKm8IQsw/QLIii6HVb+uxOGxbDlOba8Ah/urlwgOKhA3S/sNIYZoGm7bg9StORAw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.11.0/fala-ai116-115.delta" sparkle:deltaFrom="115" length="6227034" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TzqVneznVlMrGorem+YCujnum/1Ho8EiOZqqsSCY0vG43cfdHoHVG2o32d071eQpItbizo2lxLHONIzxWOEBAQ=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.11.0/fala-ai116-114.delta" sparkle:deltaFrom="114" length="6512786" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RcoF6lktZe/jyLE6uGNR+9EA9GIfnhDRhXRl/ZUEwHDFVP3xnql6YQI35n8sipBckL+J5QB0qQs/zINgfkuBAw=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.11.0/fala-ai116-113.delta" sparkle:deltaFrom="113" length="6618974" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="m+zJfjpcNNohM6GgnIDw5MarkHqbovie+YjpdK+uBlk08Y4QdoR6ayNeDIsq4dot6st8SqnJQEFlYrhhRmovCg=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.11.0/fala-ai116-112.delta" sparkle:deltaFrom="112" length="6555830" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Q5oBBlWpb8IsdUeZal34Ht8n7nAJyTOWdNrfX1UZr9IF+emEjA7qcxoCwNcdU3LlnLJ3MY4DRKa0G8cuWL+nCQ=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.11.0/fala-ai116-111.delta" sparkle:deltaFrom="111" length="6841154" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ozlj8pq5GffsDo9ktjrZkCIUZeIM7cu3dWe8bVM9/hAvM5YaYPIFwMe8h1bQ7frf6b1R7qQ4/ZYxPUPQjpkcCQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.10.0</title>
             <pubDate>Thu, 24 Dec 2026 20:01:35 -0300</pubDate>
             <link>https://github.com/Gitarcitano/falai-releases/releases</link>
@@ -466,6 +551,6 @@ O fala.ai pode ajustar o tom ao site aberto e aprender palavras que você corrig
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: uiQqNwAZ9nGEfUGBZqiQ8ikilFcWlfpTlXeLeupAoaYCANixJrAsj6Q/WndhKAoQJpYunYY2G2yQMOfYpntvCg==
-length: 57282
+edSignature: YSo2/Cf75rCRIwYkTKuLoYghAB/MF+cJ9yidcUuvQgOAk2cEL9F52o7B1iX1iUF7+XoQHyCiD+DQz5Fe2HBfCg==
+length: 66214
 -->
