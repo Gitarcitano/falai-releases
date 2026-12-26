@@ -6,6 +6,47 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>fala ai</title>
         <item>
+            <title>0.11.1</title>
+            <pubDate>Sat, 26 Dec 2026 10:39:00 -0300</pubDate>
+            <link>https://github.com/Gitarcitano/falai-releases/releases</link>
+            <sparkle:version>117</sparkle:version>
+            <sparkle:shortVersionString>0.11.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+### Todas as plataformas
+
+- O texto fica pronto mais rápido depois da parada, principalmente com muitas palavras no dicionário.
+- A sincronização da conta não baixa mais o histórico de uso inteiro a cada rodada.
+
+### iPhone, iPad e Mac
+
+- Transcrever um arquivo longo usa bem menos memória.
+- Os modelos de voz baixam vários arquivos ao mesmo tempo, e a conferência deles é mais rápida.
+- Cancelar o preparo de um modelo de voz não apaga mais o que já foi baixado.
+- O Início, o Histórico e o Dicionário respondem mais rápido para quem tem milhares de ditados ou palavras.
+
+### iPhone e iPad
+
+- O app ocupa menos espaço, e o teclado usa menos memória.
+- O teclado transcreve enquanto você fala em todos os tons, e não só em alguns.
+- As sugestões, a correção e o deslizar para digitar respondem mais rápido, principalmente com um dicionário grande.
+- O app abre mais rápido.
+
+### Mac
+
+- A pílula mostra uma prévia do que você está falando.
+- O texto aparece no campo mais rápido depois que você para de falar.
+]]></description>
+            <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.11.1/fala.ai-0.11.1.dmg" length="107712134" type="application/octet-stream" sparkle:edSignature="kBI5V08VjBAFgGptu6zWQXx9F73eWjXp+ANIHt7VB+wlAvyRhEaGeAEvvSGEwkn88mqYAiz2qut4KQ5T/+44CA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.11.1/fala-ai117-116.delta" sparkle:deltaFrom="116" length="4493414" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yiVYuzEbEjXHn6Rwfr5lnrzz2CsJrkmNaNfxzlkR4EhocWSS1r73WP4o7kp/6hHUPYbkh6ggPixi5R5Y+A1ICw=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.11.1/fala-ai117-115.delta" sparkle:deltaFrom="115" length="6318430" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4bS+Huud64NjBuTHCZwBS/IAJY7UPDVihn85oXLExQFNd1jklshASI2Fwr89r600dvhHNqz4GhADXwlQk6MpBQ=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.11.1/fala-ai117-114.delta" sparkle:deltaFrom="114" length="6502974" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YMz2DoH5PtJlJt0ErbJF4otu8xiyIzwCkHT9Q8CRMx7adODK0Wp2jvYVYQ1jaxk++Z2lnC5rDyM/nT0dJN2QBg=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.11.1/fala-ai117-113.delta" sparkle:deltaFrom="113" length="6535662" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pdCiVeMbWXJzsk5sPLM+WXf3HLotP4s/uxBXUaNk4NmFQ203NiPVQ3W0Anu7q5D2o493n8venHgCYmRQJ6i8Cw=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.11.1/fala-ai117-112.delta" sparkle:deltaFrom="112" length="6571638" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KHUILEMCYfbSbyXWeEmMkB3czElXvh5hQFl4e6I9LwuYQ2t3QH+fogESi0vrq+OCD2UciSgNoRQbbufxb9eRBQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.11.0</title>
             <pubDate>Fri, 25 Dec 2026 22:40:14 -0300</pubDate>
             <link>https://github.com/Gitarcitano/falai-releases/releases</link>
@@ -551,6 +592,6 @@ O fala.ai pode ajustar o tom ao site aberto e aprender palavras que você corrig
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: YSo2/Cf75rCRIwYkTKuLoYghAB/MF+cJ9yidcUuvQgOAk2cEL9F52o7B1iX1iUF7+XoQHyCiD+DQz5Fe2HBfCg==
-length: 66214
+edSignature: lKhH5AtTo4P0WnxToAv586VaM5+VfQnJPZHb5ntsO4G2rFNsIxCByiOeQkwIdz8/mB86m6BuL48ah6eZeMGUDw==
+length: 70168
 -->
