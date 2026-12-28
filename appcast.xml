@@ -6,6 +6,48 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>fala ai</title>
         <item>
+            <title>0.14.0</title>
+            <pubDate>Mon, 28 Dec 2026 16:19:41 -0300</pubDate>
+            <link>https://github.com/Gitarcitano/falai-releases/releases</link>
+            <sparkle:version>126</sparkle:version>
+            <sparkle:shortVersionString>0.14.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+### iPhone, iPad, Mac e Linux
+
+- No Dicionário, busque pela palavra certa ou por uma grafia que saiu errada. A nova tabela mostra a origem e os usos de cada palavra, com filtros e ordenação.
+
+### iPhone e iPad
+
+- O teclado preserva o “e” em “meu nome e o telefone” e evita acrescentar acentos a endereços e nomes de arquivo.
+- O teclado entende melhor “tô indo” e “tá demorando” e sugere “por” e “pouco” quando você digita “dormir po”.
+- A barra sugere mais palavras depois de duas letras. Ao apagar, você pode ver sugestões para o texto que ficou e desfazer uma correção na mesma barra.
+- O teclado recupera melhor os acentos em “não”, “né” e “é”. Ele revisa a frase ao digitar a pontuação e usa as próximas palavras para distinguir “é isso por hoje” de “e isso por si só”.
+
+### Linux
+
+- Agora você instala o app, o serviço de ditado e as integrações com o sistema em um único pacote.
+
+### Android
+
+- Se o teclado não puder confirmar o campo de destino, toque em Inserir para colocar o ditado no campo certo. Quando a recuperação não estiver disponível, o teclado avisa que é preciso ditar de novo. Se o Android interromper a sessão de mídia, o app avisa que é preciso abrir o arquivo novamente.
+- O teclado separa ditados e palavras por gesto com espaços e mantém o ditado quando o editor reinicia o mesmo campo. Girar a tela preserva a transcrição de mídia. Sair dos ajustes mantém o download do modelo de escrita em andamento.
+- No Android, o Versátil e o Rápido entregam o texto mais cedo em ditados seguidos. O Preciso ficou mais rápido em celulares ARM compatíveis e interrompe o processamento ao cancelar o ditado.
+- O Android ganhou sincronização opcional do dicionário e das estatísticas, detecção local de risadas e controle sobre o texto e o áudio incluídos no diagnóstico. A correção do teclado reconhece mais palavras e nomes próprios.
+- O teclado mantém a tela acesa durante o ditado, permite recuperar a fala interrompida no app de origem e evita autocorreções em links e endereços de e-mail.
+- O teclado ganhou prévia nas pausas, até quatro combinações de idiomas, calibração do toque e modo flutuante. Em aparelhos compatíveis, o modelo de escrita opcional revisa, traduz, edita por voz e resume transcrições no aparelho.
+- A primeira versão de teste do teclado permite digitar e ditar em português, inglês e espanhol. O Básico já vem instalado e funciona sem internet.
+]]></description>
+            <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.14.0/fala.ai-0.14.0.dmg" length="107775983" type="application/octet-stream" sparkle:edSignature="rOYCzyVSxUozHnWHYdQMRCX/6S84S/8HrXOGsYzOHt2OrN58USERQ7N/icpeZheoGCaxuAb+Q+sbbRq/FfVtAA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.14.0/fala-ai126-124.delta" sparkle:deltaFrom="124" length="3267362" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="oeqp6B2r3ladO2Is8mMzdNpKBDsE8Gv0VkyNYM7xLLcM8qpXj+4GWbb/2vSBpjk3WD3tYB8IDRTNmAUzeUw9Aw=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.14.0/fala-ai126-117.delta" sparkle:deltaFrom="117" length="3358822" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="aiPlcMkJMp2tj4QPrGmlptxGGbCle8b+ipEzGTKU6oucbXV7lEEqn++fSR5WU+Ic71GepBO2e2874f6s64JBCw=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.14.0/fala-ai126-116.delta" sparkle:deltaFrom="116" length="4813794" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1e5IiiUBCOtE1fubXUVFhSSxJ8Pbe9x/+K+WDf2YqiQxrcAf71ytX/FRXKSc7+7j0xfpBqGsOLIiBpQqogBfCg=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.14.0/fala-ai126-115.delta" sparkle:deltaFrom="115" length="6511206" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="e+hpOgngDd4A0rztaGNBvRcVEEWwFbn/V7w9bQZeOv/khml7YTDfw/vLt02/o7CtipVtBVTyC+2gy8WpIGH1CQ=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.14.0/fala-ai126-114.delta" sparkle:deltaFrom="114" length="6689450" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hrXAKFUoc6WeSJIWUJXKuBPqsVZ9UTnx1bOrmw1hN13jqmh597PNnN9zlHS6VA44cAwNhDz2PUYXnATapKHjDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.12.0</title>
             <pubDate>Sat, 26 Dec 2026 22:27:16 -0300</pubDate>
             <link>https://github.com/Gitarcitano/falai-releases/releases</link>
@@ -623,6 +665,6 @@ O fala.ai pode ajustar o tom ao site aberto e aprender palavras que você corrig
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: azCKfUacsVCCbAVBhYnJq3Je9dS/5t98BM7D1V1k5+/Tta9jRUxopaorY8pSSvNThZYBXm94fyFyEKk2FFqYAg==
-length: 74267
+edSignature: QfgsoKizarQGeNYi4EObl0NojIaB6o+mhEO+BOsG7LQOhe8ivC9dq740cuGHPFuVnMXcxN5FhqWlzBZKWjjIAA==
+length: 79686
 -->
