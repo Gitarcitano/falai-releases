@@ -6,6 +6,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>fala ai</title>
         <item>
+            <title>0.15.1</title>
+            <pubDate>Tue, 29 Dec 2026 23:52:52 -0300</pubDate>
+            <link>https://github.com/Gitarcitano/falai-releases/releases</link>
+            <sparkle:version>128</sparkle:version>
+            <sparkle:shortVersionString>0.15.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+### Mac
+
+- Corrigimos uma falha que podia fechar o fala.ai ao conectar ou desconectar um fone Bluetooth.
+]]></description>
+            <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.15.1/fala.ai-0.15.1.dmg" length="108075327" type="application/octet-stream" sparkle:edSignature="DfIW8UYcM10ijPc9vMppayhV5/6sjhMWeMTmEofeTccVdeJNBe0wdOcR9IYDxosozgOg1gqKhLzNtNCgrHkFAQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.15.1/fala-ai128-127.delta" sparkle:deltaFrom="127" length="2937366" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lC/B8Le5zdRcbTrYVh8BAAXyXY/JJzg1X30N/biHQwUCLHj1PjJse4qg3c5ZhDRKZ5hg2EGQX3xENWWlQ9uMCA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.15.0</title>
             <pubDate>Tue, 29 Dec 2026 12:03:49 -0300</pubDate>
             <link>https://github.com/Gitarcitano/falai-releases/releases</link>
@@ -696,6 +713,6 @@ O fala.ai pode ajustar o tom ao site aberto e aprender palavras que você corrig
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: aG/TND6z03QWAs3grtSuNeTlEVcqPLIiSVEUh9vGtDK2Tohgt7dTvergs2osOkKmGYHvkDodplOfApI7hTJCCg==
-length: 83830
+edSignature: 2mLwFCEoXM9hgaIF4LMiHn0YVZ/JrEjI7LSPqxUX92WvsxPCcbWywx9pUUP2WK6KAZCBzTsQHQE4L+dbnehSBw==
+length: 85185
 -->
