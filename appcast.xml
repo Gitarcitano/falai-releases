@@ -6,6 +6,60 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>fala ai</title>
         <item>
+            <title>0.17.0</title>
+            <pubDate>Fri, 01 Jan 2027 10:48:25 -0300</pubDate>
+            <link>https://github.com/Gitarcitano/falai-releases/releases</link>
+            <sparkle:version>131</sparkle:version>
+            <sparkle:shortVersionString>0.17.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+### iPhone, iPad, Mac e Linux
+
+- O ditado em português volta a escrever “aí” no meio da frase e “Aí” no começo, mesmo se o dicionário tiver aprendido “aÍ” por engano. A correção também vale para “não”, “já”, “você” e “daí”.
+- Em português, listas ditadas e muletas como “é...”, “tipo” e “sabe?” agora são resolvidas na hora, sem passar pelo modelo de linguagem, nos tons que não reescrevem (Original, Casual, Bem casual e Prompt). O texto sai mais cedo e com menos trocas de palavras.
+- Arquivos e áudios recebidos com a voz gravada baixo agora são transcritos em vez de darem “sem fala”.
+
+### iPhone, iPad e Mac
+
+- O dicionário só aprende uma troca depois que você faz a mesma correção em dois ditados diferentes. Assim, um erro de digitação isolado não se repete nos próximos ditados.
+
+### iPhone e iPad
+
+- O teclado volta a pôr o acento em palavras como “não”, “está”, “só” e “né” mesmo se você tem um contato como “Nao Atender” ou já manteve a forma sem acento uma vez. Para escrever sempre sem acento, cadastre a palavra no dicionário.
+- Fechar aspas ou parênteses também corrige a palavra digitada.
+- Deslizar para digitar erra bem menos, principalmente quando o dedo corta as curvas ou solta longe da última letra, e confunde menos português e inglês.
+- O deslizar escreve contrações do inglês, como “don't” e “I'm”, e põe a maiúscula em nomes como “LinkedIn” e “Brasil”.
+- O teclado conhece mais palavras em inglês, como “wifi”, “Spotify” e “Instagram”.
+- Em português, o Ajude-me a escrever faz mensagens, emails, convites e anúncios mais curtos e diretos, sem lista que você não pediu e com menos frases de enfeite. Explicações continuam como antes.
+
+### Mac
+
+- Nos Macs com chip da Apple, o Versátil e o Preciso ficaram bem mais rápidos: uma frase curta sai em cerca de um terço do tempo no Versátil e um quarto no Preciso. Quem já usava um deles passa sozinho para a versão nova. A troca acontece em segundo plano, sem parar o ditado.
+- No tom Limpo em português, a maioria dos ditados sai quase na hora: quando o texto já está resolvido, o app não espera mais a Apple Intelligence. Ela continua revisando quando você muda de ideia no meio da frase ou quando há erro de concordância.
+- Depois de um ditado longo, a Apple Intelligence começa a revisar o texto mais rápido.
+- O texto não espera mais o corretor ortográfico do sistema abrir, o que atrasava alguns ditados em meio segundo.
+- Com o Preciso V2, o texto aparece cerca de 0,05 s mais cedo quando você aperta o atalho logo depois de falar.
+- A pílula não some mais quando você começa um ditado logo depois de terminar outro.
+- O ditado entra no campo de busca do Spotlight, do Raycast e do Alfred mesmo com outro app atrás.
+- Se o fone Bluetooth abrir sem mandar som, o fala.ai religa o microfone sozinho e continua o ditado.
+
+### Linux
+
+- O modelo Básico passa a considerar as palavras do seu dicionário enquanto transcreve e acerta um ou outro nome a mais.
+
+### Linux e Mac
+
+- Ligue “Espaço depois do ditado” em Ajustes > Geral para o texto já terminar com um espaço, pronto para o próximo ditado. A opção começa desligada.
+]]></description>
+            <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.17.0/fala.ai-0.17.0.dmg" length="109449506" type="application/octet-stream" sparkle:edSignature="YlynkiBO/9m3dJaJvBIvd3VNwgdjASVJpoQ1mt9vZ7Su42LITigfHwXcZNvBdtYMebsfp6Uv5JdX8pq4si7mDA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.17.0/fala-ai131-128.delta" sparkle:deltaFrom="128" length="6340454" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wozLBvM1VIPT+HnipydqIiGRO1Y8xCl0Fa2u+amqP5p8hrVnS2wQAAg1QeP7jUhfPOJgKuRaol6Xah4E7N1OBw=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.17.0/fala-ai131-127.delta" sparkle:deltaFrom="127" length="6523586" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PMwUHg8ARg2AkNeyTJrQ53BJDh+kO3dmXgLGMhWqqgAKIdN2QkvCZv4CgnflAsf3WbUlaanQffKSj42pJCXcCQ=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.17.0/fala-ai131-126.delta" sparkle:deltaFrom="126" length="7252714" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="A2B9cNeTE4Kd+Rqw40mrHYqsYJPMT761SX2mFkTQGjfJ2Vfhvkg1XhU6THwz2cVFrn3l0woOGefgD5rvulz3Cg=="/>
+                <enclosure url="https://github.com/Gitarcitano/falai-releases/releases/download/v0.17.0/fala-ai131-124.delta" sparkle:deltaFrom="124" length="7470074" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="P8kOBMZcH2j4wW/1pVCY7wq9uXlIZPpr15cTKj+VrANe9HkW7TbfpQw3egJ1nXjsa4vW1brn95ww/Gm3LMJtCw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.15.1</title>
             <pubDate>Tue, 29 Dec 2026 23:52:52 -0300</pubDate>
             <link>https://github.com/Gitarcitano/falai-releases/releases</link>
@@ -713,6 +767,6 @@ O fala.ai pode ajustar o tom ao site aberto e aprender palavras que você corrig
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 2mLwFCEoXM9hgaIF4LMiHn0YVZ/JrEjI7LSPqxUX92WvsxPCcbWywx9pUUP2WK6KAZCBzTsQHQE4L+dbnehSBw==
-length: 85185
+edSignature: ORaShN4u8Fjg65XJtDHBuzp+zTcPVLQDNN2t6llkHhH4V1rGpaGkktXgD2h4YuizFIPQt77R0I7oaBqxaXRqCw==
+length: 90957
 -->
